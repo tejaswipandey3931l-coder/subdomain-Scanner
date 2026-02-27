@@ -1,0 +1,4 @@
+tldextract
+dnspython
+requests
+urllib3
